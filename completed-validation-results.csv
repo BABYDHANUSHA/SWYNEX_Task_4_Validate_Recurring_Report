@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,160 rows; required fields populated; valid dates; unique IDs,160 rows; missing cells=0; invalid dates=0; duplicate IDs=0,PASS,Validated supplied practice-data.csv; source rows preserved.
+T02,Missing or empty input,A required field with an empty value is detected and flagged,Controlled test: set one record's team to blank; missing-value check detects 1 missing required value,PASS,Simulated test only; supplied source file itself has no missing values.
+T03,Constraint violation,"A negative value in target, actual, or cost is detected and flagged",Controlled test: set one record's cost to -1; non-negative check detects the violation,PASS,"Assumption-based rule: target, actual and cost should be non-negative; no explicit limits were supplied."

@@ -1,0 +1,10 @@
+check,expected_rule,observed_result,status
+File structure,6 expected columns present,"6 columns: record_id, date, team, target, actual, cost",PASS
+Record count,160 practice records supplied,160,PASS
+Required values,No blanks in required fields,0,PASS
+Exact duplicate rows,No exact duplicate rows,0,PASS
+Unique record IDs,record_id values unique,0,PASS
+ID format,RECORD-#### pattern,0 invalid IDs,PASS
+Date validity,All dates parse successfully,0 invalid dates; range 2026-01-01 to 2026-05-30,PASS
+Numeric fields,"target, actual and cost are numeric","{'target': 0, 'actual': 0, 'cost': 0}",PASS
+Non-negative numeric values,"Assumption: target, actual and cost >= 0","{'target': 0, 'actual': 0, 'cost': 0}",PASS

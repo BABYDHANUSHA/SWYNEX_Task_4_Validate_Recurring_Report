@@ -1,0 +1,4 @@
+team,record_count,target_total,actual_total,cost_total,variance_actual_minus_target,achievement_pct
+Operations,53,7115,7602,1449,487,106.84
+Sales,55,7015,8364,1514,1349,119.23
+Support,52,5926,7378,1396,1452,124.5
